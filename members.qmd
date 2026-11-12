@@ -41,8 +41,6 @@ L’image de Marty est tirée du [McGill Tribune](https://tinyurl.com/55wf3bae).
 
 [![Manuel Hanna](images/manuel.png){fig-alt="Photo de Manuel Hanna"}](#Manuel)
 
-[![Sophie Yun](images/Sophie.jpg){fig-alt="Photo de Sophie Yun"}](#Sophie)
-
 [![Wayne Wu](images/Wayne.jpg){fig-alt="Photo de Wayne Wu"}](#Wayne)
 
 [![Xueqing Zhai](images/Xueqing.jpg){fig-alt="Photo de Xueqing Zhai"}](#Xueqing)
@@ -206,22 +204,6 @@ L’image de Marty est tirée du [McGill Tribune](https://tinyurl.com/55wf3bae).
 
 ------------------------------------------------------------------------
 
-<a name="Sophie"></a>
-
-#### Sophie Yun
-
-::: column-margin
-![](images/Sophie.jpg){fig-alt="Photo de Sophie Yun" width="200"}
-:::
-
--   Étudiant au baccalauréat en pharmacologie, Université McGill
-
--   Je m'intéresse aux neurosciences, à la pharmacologie et à la physiologie humaine, tant individuellement que dans leurs interactions. J'adore découvrir comment les substances que nous consommons et auxquelles nous sommes exposés au quotidien agissent sur le corps et le cerveau, ainsi que la manière dont différents systèmes – vestibulaire, visuel, olfactif et auditif – fonctionnent ensemble sur le plan mécanique et comment cela se traduit sur le plan physique et comportemental. Je suis particulièrement attirée par la compréhension de la manière dont ces domaines se recoupent et s'influencent mutuellement dans un contexte médical.
-
--   [Email](mailto:sophie.a.yun@mail.mcgill.ca)
-
-------------------------------------------------------------------------
-
 <a name="Wayne"></a>
 
 #### Wayne Wu
@@ -381,8 +363,8 @@ lonlist <- c(76.874224, 104.074123, 34.881787, -79.3832, 23.16433, 7.26608, 1.60
 
 namezlist <- c("suresh", "Haoxiang", "oren", "amanda", "kasia", "Anais", "yohai", "Injy", "Yavuz", "Lilia", "Alexandru", "Youzhi", "noa", "Bradley", "Sarah", "Pegah", "Divi", "Romina", "Sizhuo", "Lilie", "jerome", "Louis", "jacky", "alexparent", "Yagya", "lian", "azhao", "dinesh", "dhruvanshu", "buxin", "maya", "xinning", "evan", "isidore", "sabrina", "taimaa", "annarose", "Yiqing", "Kevin", "Edward", "Claire", "Lihong", "Deepansh", "Rashed", "Jonathan", "Linjing", "Alison", "Eliot", "Sammy", "Tanya", "Manuel", "Eva", "Xueqing", "Sophie", "Wayne", "Zifan", "Shahad", "Simmi", "Jada", "fatma", "lavinia", "erik", "meena", "shuxin")
 
-nowies <- is.element(namezlist, c("suresh", "yohai", "azhao", "buxin", "maya", "Manuel", "Xueqing", "Sophie", "Wayne", "Zifan", "Jada", "fatma", "erik", "meena", "shuxin"))
-oldies <- is.element(namezlist, c("Haoxiang", "oren", "amanda", "kasia", "Anais", "Injy", "Yavuz", "Lilia", "Alexandru", "Youzhi", "noa", "Bradley", "Sarah", "Pegah", "Divi", "Romina", "Sizhuo", "Lilie", "jerome", "Louis", "jacky", "alexparent", "Yagya", "lian", "dinesh", "dhruvanshu", "xinning", "evan", "isidore", "sabrina", "taimaa", "annarose", "Yiqing", "Kevin", "Edward", "Claire", "Lihong", "Deepansh", "Rashed", "Jonathan", "Linjing", "Alison", "Eliot", "Sammy", "Tanya", "Eva", "Shahad", "Simmi", "lavinia"))
+nowies <- is.element(namezlist, c("suresh", "yohai", "azhao", "buxin", "maya", "Manuel", "Xueqing", "Wayne", "Zifan", "Jada", "fatma", "erik", "meena", "shuxin"))
+oldies <- is.element(namezlist, c("Haoxiang", "oren", "amanda", "kasia", "Anais", "Injy", "Yavuz", "Lilia", "Alexandru", "Youzhi", "noa", "Bradley", "Sarah", "Pegah", "Divi", "Romina", "Sizhuo", "Lilie", "jerome", "Louis", "jacky", "alexparent", "Yagya", "lian", "dinesh", "dhruvanshu", "xinning", "evan", "isidore", "sabrina", "taimaa", "annarose", "Yiqing", "Kevin", "Edward", "Claire", "Lihong", "Deepansh", "Rashed", "Jonathan", "Linjing", "Alison", "Eliot", "Sammy", "Tanya", "Eva", "Sophie", "Shahad", "Simmi", "lavinia"))
 
 lat<-latlist[nowies]
 lon<-lonlist[nowies]
@@ -405,11 +387,7 @@ ogeocode2 <- st_as_sf(ogeocode, coords = c("lonold", "latold"), crs = 4326)
 
 usesize<-1.0 #0.5
 
-# Fixed by Codex on 2026-09-05
-# What: Render the world map with the Equal Earth projection (EPSG:8857).
-# Why: The previous longitude/latitude layout exaggerated high-latitude land areas.
-# How: tmap reprojects the World layer and all subsequent point layers into one equal-area display CRS.
-tm_shape(World, crs = "EPSG:8857")+
+tm_shape(World)+
   tm_fill(col='darkslategray2')+
   tm_borders(col="black")+
   tm_layout(

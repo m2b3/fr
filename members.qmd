@@ -39,19 +39,11 @@ L’image de Marty est tirée du [McGill Tribune](https://tinyurl.com/55wf3bae).
 
 [![Alex Zhao](images/alexsm.jpg){fig-alt="Photo de Alex Zhao"}](#azhao)
 
-[![Manuel Hanna](images/manuel.png){fig-alt="Photo de Manuel Hanna"}](#Manuel)
-
 [![Wayne Wu](images/Wayne.jpg){fig-alt="Photo de Wayne Wu"}](#Wayne)
-
-[![Xueqing Zhai](images/Xueqing.jpg){fig-alt="Photo de Xueqing Zhai"}](#Xueqing)
-
-[![Zifan Qian](images/Zifan.jpg){fig-alt="Photo de Zifan Qian"}](#Zifan)
 
 [![Jada Ke Thompson](images/Jada.jpg){fig-alt="Photo de Jada Ke Thompson"}](#Jada)
 
 [![Fatma Ozlem](images/fatma.jpg){fig-alt="Photo de Fatma Ozlem"}](#fatma)
-
-[![Erik Mas](images/Erik.jpg){fig-alt="Photo de Erik Mas"}](#erik)
 
 [![Meena Ramadan](images/Meena.jpg){fig-alt="Photo de Meena Ramadan"}](#meena)
 
@@ -75,6 +67,12 @@ L’image de Marty est tirée du [McGill Tribune](https://tinyurl.com/55wf3bae).
 [![Katarzyna Jurewicz, Jagiellonian University](images/kasia.png){fig-alt="Photo de Kasia"}](http://www.tinyurl.com/kjurewicz-scholar)
 
 [![Sabrina Du, McGill](images/SabrinaDu_Picture.jpg){fig-alt="Photo de Sabrina"}](https://www.linkedin.com/in/dusabrina/)
+
+[![Manuel Hanna, McGill](images/manuel.png){fig-alt="Photo de Manuel"}](mailto:manuel.hanna@mail.mcgill.ca)
+
+[![Zifan Qian, McGill](images/Zifan.jpg){fig-alt="Photo de Zifan"}](https://scholar.google.com/citations?user=hLBvu8gAAAAJ&hl=en&oi=ao)
+
+[![Erik Mas, McGill](images/Erik.jpg){fig-alt="Photo de Erik"}](mailto:erik.mas@mail.mcgill.ca)
 
 [![Ron Schondorf, McGill](images/Ron.jpg){fig-alt="Photo de Ron"}](https://www.mcgill.ca/neurology-neurosurgery/ronald-schondorf-phd-md-frcpc-faas)
 
@@ -186,24 +184,6 @@ L’image de Marty est tirée du [McGill Tribune](https://tinyurl.com/55wf3bae).
 
 ------------------------------------------------------------------------
 
-<a name="Manuel"></a>
-
-#### Manuel Hanna
-
-::: column-margin
-![](images/manuel.png){fig-alt="Photo de Manuel Hanna" width="200"}
-:::
-
--   B.Eng. Génie Logiciel (majeure) et Génie Biomédical (mineure), McGill.
-
--   En tant qu'étudiant en Génie Logiciel j'avais commencé ma mineure en Génie Biomédical il y a un an avec le but d'explorer les systèmes neuronaux. Je suis particulièrement intéressé à faire de la recherche sur les processus cognitifs comme l'attention et l'apprentissage moteur en utilisant la modélisation computationnelle.
-
--   J'aime surtout jouer au soccer.
-
--   [Email](mailto:manuel.hanna@mail.mcgill.ca)
-
-------------------------------------------------------------------------
-
 <a name="Wayne"></a>
 
 #### Wayne Wu
@@ -219,40 +199,6 @@ L’image de Marty est tirée du [McGill Tribune](https://tinyurl.com/55wf3bae).
 -   En dehors des études, j’aime chanter et écrire des chansons.
 
 -   [Email](mailto:wayne.wu@mail.mcgill.ca)
-
-------------------------------------------------------------------------
-
-<a name="Xueqing"></a>
-
-#### Xueqing Zhai
-
-::: column-margin
-![](images/Xueqing.jpg){fig-alt="Photo de Xueqing Zhai" width="200"}
-:::
-
--   Maîtrise (sans mémoire) en informatique à l’Université McGill.
-
--   J’ai obtenu un baccalauréat spécialisé en informatique à l’Université de Toronto, avec une spécialisation en apprentissage automatique et en conception de jeux. Je m’intéresse à l’application de l’apprentissage automatique à des problèmes concrets, ainsi qu’à des approches comme la génération augmentée par récupération (RAG) et l’intégration de modèles.
-
--   Pendant mon temps libre, j’aime jouer à des jeux vidéo et faire de la peinture numérique.
-
--   [Email](mailto:xueqing.zhai@mail.mcgill.ca)
-
-------------------------------------------------------------------------
-
-<a name="Zifan"></a>
-
-#### Zifan Qian
-
-::: column-margin
-![](images/Zifan.jpg){fig-alt="Photo de Zifan Qian" width="200"}
-:::
-
--   Maîtrise en management analytique, McGill
-
--   Baccalauréat ès sciences en informatique, Université de l’Alberta
-
--   [Email](mailto:zifan.qian@mail.mcgill.ca); [Google Scholar]( https://scholar.google.com/citations?user=hLBvu8gAAAAJ&hl=en&oi=ao)
 
 ------------------------------------------------------------------------
 
@@ -289,22 +235,6 @@ L’image de Marty est tirée du [McGill Tribune](https://tinyurl.com/55wf3bae).
 -   Mes recherches portent sur la perception du temps, le traitement de la récompense, les préférences alimentaires et l’influence de la musique sur les processus cognitifs. Je m’intéresse aux neurosciences comportementales et cognitives, en particulier aux mécanismes par lesquels la récompense et les émotions influencent les jugements temporels et la prise de décision. Mes travaux combinent des méthodes psychophysiques, les techniques EEG/ERP et l’analyse quantitative des données afin d’étudier les mécanismes neuronaux et comportementaux qui sous-tendent la perception et la cognition.
 
 -   [Email](mailto:fatma.ozlem@mail.mcgill.ca)
-
-------------------------------------------------------------------------
-
-<a name="erik"></a>
-
-#### Erik Mas
-
-::: column-margin
-![](images/Erik.jpg){fig-alt="Photo de Erik Mas" width="200"}
-:::
-
--   Doctorat en Sciences Quantitatives du Vivant à McGill
-
--   Ma recherche se consacre principalement à l’unification de la psychologie et de la méthodologie statistique rigoureuse. Précisément, j'exploite la puissance des nouveaux modèles prédictifs et inférentiels pour faire avancer la recherche neurocognitive.
-
--   [Email](mailto:erik.mas@mail.mcgill.ca)
 
 ------------------------------------------------------------------------
 
@@ -363,8 +293,8 @@ lonlist <- c(76.874224, 104.074123, 34.881787, -79.3832, 23.16433, 7.26608, 1.60
 
 namezlist <- c("suresh", "Haoxiang", "oren", "amanda", "kasia", "Anais", "yohai", "Injy", "Yavuz", "Lilia", "Alexandru", "Youzhi", "noa", "Bradley", "Sarah", "Pegah", "Divi", "Romina", "Sizhuo", "Lilie", "jerome", "Louis", "jacky", "alexparent", "Yagya", "lian", "azhao", "dinesh", "dhruvanshu", "buxin", "maya", "xinning", "evan", "isidore", "sabrina", "taimaa", "annarose", "Yiqing", "Kevin", "Edward", "Claire", "Lihong", "Deepansh", "Rashed", "Jonathan", "Linjing", "Alison", "Eliot", "Sammy", "Tanya", "Manuel", "Eva", "Xueqing", "Sophie", "Wayne", "Zifan", "Shahad", "Simmi", "Jada", "fatma", "lavinia", "erik", "meena", "shuxin")
 
-nowies <- is.element(namezlist, c("suresh", "yohai", "azhao", "buxin", "maya", "Manuel", "Xueqing", "Wayne", "Zifan", "Jada", "fatma", "erik", "meena", "shuxin"))
-oldies <- is.element(namezlist, c("Haoxiang", "oren", "amanda", "kasia", "Anais", "Injy", "Yavuz", "Lilia", "Alexandru", "Youzhi", "noa", "Bradley", "Sarah", "Pegah", "Divi", "Romina", "Sizhuo", "Lilie", "jerome", "Louis", "jacky", "alexparent", "Yagya", "lian", "dinesh", "dhruvanshu", "xinning", "evan", "isidore", "sabrina", "taimaa", "annarose", "Yiqing", "Kevin", "Edward", "Claire", "Lihong", "Deepansh", "Rashed", "Jonathan", "Linjing", "Alison", "Eliot", "Sammy", "Tanya", "Eva", "Sophie", "Shahad", "Simmi", "lavinia"))
+nowies <- is.element(namezlist, c("suresh", "yohai", "azhao", "buxin", "maya", "Wayne", "Jada", "fatma", "meena", "shuxin"))
+oldies <- is.element(namezlist, c("Haoxiang", "oren", "amanda", "kasia", "Anais", "Injy", "Yavuz", "Lilia", "Alexandru", "Youzhi", "noa", "Bradley", "Sarah", "Pegah", "Divi", "Romina", "Sizhuo", "Lilie", "jerome", "Louis", "jacky", "alexparent", "Yagya", "lian", "dinesh", "dhruvanshu", "xinning", "evan", "isidore", "sabrina", "taimaa", "annarose", "Yiqing", "Kevin", "Edward", "Claire", "Lihong", "Deepansh", "Rashed", "Jonathan", "Linjing", "Alison", "Eliot", "Sammy", "Tanya", "Manuel", "Eva", "Xueqing", "Sophie", "Zifan", "Shahad", "Simmi", "lavinia", "erik"))
 
 lat<-latlist[nowies]
 lon<-lonlist[nowies]
@@ -413,6 +343,9 @@ tm_shape(World)+
 	+ Buxin Liao (2024), IPN
     + Oren Gurevitch (2025), Physiology
     + Noa Kemp (2025), Physiology
+*   Rotation QLS - Erik Mas
+*   BIEN 471 - Manuel Hanna
+*   BUSA 611/613 - Zifan Qian, Ruihe Zhang
 *   PHGY 396 - Sean Solomon, Sarah Beydoun, Pegah Aghili, Jacky Chen, Manuel Hanna, Sophie Yun
 *   PHGY 461 - Isidore Victorri
 *   COMP 401 - Nevine Nzabonimpa, Evan Jiang
@@ -425,11 +358,12 @@ tm_shape(World)+
 *   BIOL 468 - Eliot Mudry Danisch
 *   Bourse de Recherche Mackey-Glass -- Tim Yang
 *   Fellow de recherche d’été du CDSI – Yiqing Zhu
+*   CDSI Faculty-Student Research Bridge - Xueqing Zhai
 *   Chercheur·e bénévole - Claire Yang, Edward Tong
 *   Stage d'été McGill-EAU - Rashed Alhosani
 *   Stagiaires MITACS Globalink - Linjing Wang, Jonathan Morris, Alison Jiaxi Wang
 *   NSERC SURA - Sabrina Du
-*   FSRB MMA - Srimayee Agnihotram
+*   CDSI-MMA - Srimayee Agnihotram, Zifan Qian
 *   Stagiaires d’été – Evan Jiang, Yagya Joshi, Kevin (Yuze) Liu
 *   Étudiants de 1er Cycle Observateurs - Caden Welch, Max Tweedale, Elisa Niunin, Yavuz Shahzad, Divi Maheshwari, Lilie Jeanneaux, Yagya Joshi, Bradley Austin-Keiller, Lian Mouwes
 *   Stagiares (Google Summer of Code) - Dinesh Sathiaraj, Ioannis Valasakis, Prakanshul Saxena, Abhinav Venkatadri, Somnath Sharma, Jyothi Swaroop Reddy Bommareddy, Soham Mulye, Louis Martinez, Armaan Alam, Dinakar Chennupati, Dhruvanshu Joshi, Lihong Chen, Deepansh Goel, Mohd Faisal Ansari, Michael Lewis, Eva Ozturk, Faraz Shamim, Mat Vallejo, Mikaël Molliex, Abhishek Farshwal

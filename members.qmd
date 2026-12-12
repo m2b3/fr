@@ -68,11 +68,11 @@ L’image de Marty est tirée du [McGill Tribune](https://tinyurl.com/55wf3bae).
 
 [![Sabrina Du, McGill](images/SabrinaDu_Picture.jpg){fig-alt="Photo de Sabrina"}](https://www.linkedin.com/in/dusabrina/)
 
-[![Manuel Hanna, McGill](images/manuel.png){fig-alt="Photo de Manuel"}](mailto:manuel.hanna@mail.mcgill.ca)
+[![Manuel Hanna, McGill](images/manuel.png){fig-alt="Photo de Manuel"}](images/manuel.png)
 
 [![Zifan Qian, McGill](images/Zifan.jpg){fig-alt="Photo de Zifan"}](https://scholar.google.com/citations?user=hLBvu8gAAAAJ&hl=en&oi=ao)
 
-[![Erik Mas, McGill](images/Erik.jpg){fig-alt="Photo de Erik"}](mailto:erik.mas@mail.mcgill.ca)
+[![Erik Mas, McGill](images/Erik.jpg){fig-alt="Photo de Erik"}](images/Erik.jpg)
 
 [![Ron Schondorf, McGill](images/Ron.jpg){fig-alt="Photo de Ron"}](https://www.mcgill.ca/neurology-neurosurgery/ronald-schondorf-phd-md-frcpc-faas)
 

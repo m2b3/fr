@@ -47,3 +47,11 @@
 - **Solution:** Codex replaced both URLs in the Quarto source with the journal article URLs supplied by the user. Rendering is left to the user.
 - **Result:** Both citations point directly to the requested Journal of Vision pages.
 - **Files Modified:** `output.qmd`, `CHANGE_COMMENTS.md` (not yet committed).
+
+## 2026-12-12 — Restore Isabeau's collaborator photo
+
+- **Problem:** Isabeau Prémont-Schwarz's photo was broken on the French members page.
+- **Root Cause:** The template and rendered page correctly referenced `images/isabeau.jpg`, but the French repository stored the image only at its root as `isabeau.jpg`.
+- **Solution:** Codex copied the existing photo into `images/isabeau.jpg` for future Quarto renders and `docs/images/isabeau.jpg` for the current rendered page.
+- **Result:** The French page's existing image reference now resolves. Both copies were verified byte-for-byte against the English site's photo.
+- **Files Modified:** Added `images/isabeau.jpg` and `docs/images/isabeau.jpg`; updated `CHANGE_COMMENTS.md` (uncommitted).

@@ -150,6 +150,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#canvit-link-cue-and-manuscript-links-in-news" id="toc-canvit-link-cue-and-manuscript-links-in-news" class="nav-link" data-scroll-target="#canvit-link-cue-and-manuscript-links-in-news">2026-10-01 — CanViT link cue and manuscript links in News</a></li>
   <li><a href="#foavis-independent-work-citation" id="toc-foavis-independent-work-citation" class="nav-link" data-scroll-target="#foavis-independent-work-citation">2026-11-08 — FoAViS independent-work citation</a></li>
   <li><a href="#journal-of-vision-publication-links" id="toc-journal-of-vision-publication-links" class="nav-link" data-scroll-target="#journal-of-vision-publication-links">2026-12-09 — Journal of Vision publication links</a></li>
+  <li><a href="#restore-isabeaus-collaborator-photo" id="toc-restore-isabeaus-collaborator-photo" class="nav-link" data-scroll-target="#restore-isabeaus-collaborator-photo">2026-12-12 — Restore Isabeau’s collaborator photo</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -224,6 +225,16 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Solution:</strong> Codex replaced both URLs in the Quarto source with the journal article URLs supplied by the user. Rendering is left to the user.</li>
 <li><strong>Result:</strong> Both citations point directly to the requested Journal of Vision pages.</li>
 <li><strong>Files Modified:</strong> <code>output.qmd</code>, <code>CHANGE_COMMENTS.md</code> (not yet committed).</li>
+</ul>
+</section>
+<section id="restore-isabeaus-collaborator-photo" class="level2">
+<h2 class="anchored" data-anchor-id="restore-isabeaus-collaborator-photo">2026-12-12 — Restore Isabeau’s collaborator photo</h2>
+<ul>
+<li><strong>Problem:</strong> Isabeau Prémont-Schwarz’s photo was broken on the French members page.</li>
+<li><strong>Root Cause:</strong> The template and rendered page correctly referenced <code>images/isabeau.jpg</code>, but the French repository stored the image only at its root as <code>isabeau.jpg</code>.</li>
+<li><strong>Solution:</strong> Codex copied the existing photo into <code>images/isabeau.jpg</code> for future Quarto renders and <code>docs/images/isabeau.jpg</code> for the current rendered page.</li>
+<li><strong>Result:</strong> The French page’s existing image reference now resolves. Both copies were verified byte-for-byte against the English site’s photo.</li>
+<li><strong>Files Modified:</strong> Added <code>images/isabeau.jpg</code> and <code>docs/images/isabeau.jpg</code>; updated <code>CHANGE_COMMENTS.md</code> (uncommitted).</li>
 </ul>
 
 

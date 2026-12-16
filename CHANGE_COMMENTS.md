@@ -55,3 +55,11 @@
 - **Solution:** Codex copied the existing photo into `images/isabeau.jpg` for future Quarto renders and `docs/images/isabeau.jpg` for the current rendered page.
 - **Result:** The French page's existing image reference now resolves. Both copies were verified byte-for-byte against the English site's photo.
 - **Files Modified:** Added `images/isabeau.jpg` and `docs/images/isabeau.jpg`; updated `CHANGE_COMMENTS.md` (uncommitted).
+
+## 2026-12-16 — JASA shared senior authorship
+
+- **Problem:** The JASA publication did not identify Catherine Guastavino and B. Suresh Krishna as shared senior authors.
+- **Root Cause:** The citation listed their names without contribution markers.
+- **Solution:** Codex added superscript asterisks to both names and the French note "Co-auteurs seniors", as requested by the user.
+- **Result:** The citation explicitly credits both shared senior authors.
+- **Files Modified:** `output.qmd`, `CHANGE_COMMENTS.md` (uncommitted; no site render).
